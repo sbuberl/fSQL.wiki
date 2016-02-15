@@ -10,6 +10,11 @@
 		}
 * All API methods now return false instead of null for errors and end of results for fetch methods
 
+#### New Queries:
+* CREATE SEQUENCE
+* DROP SEQUENCE
+* SHOW COLUMNS
+
 #### SQL Syntax and Query Changes:
 * Added GROUP BY and HAVING support for SELECT
 * In SELECT, LEFT, RIGHT, and FULL joins support optional OUTER keyword before it.
