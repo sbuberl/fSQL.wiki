@@ -1,6 +1,10 @@
 
 ## Changes since v1.3.1
 
+#### New Features:
+*  Sequences - From SQL standard.  Named numeric values taht you can control the start value, the min and max value, whather it can cycle etc.
+*  Identity columns - From SQL standard.  Like sequences for table columns (or a more powerful AUTOINCREMENT).  For backwards compatbility AUTOINCREMENT columns are now all the default values.
+
 #### Public API changes:
 *  Added fetch_single($results, $column = 0) method which takes in SELECT query results and returns a single column value from each row in the results.  The $column parameter is optional; if none is given it return first column of each row. If the $column parameter is a number, it is index of the column to return each time.  If it's a string, its the column name/alias of the desired row to return.
 		
@@ -11,18 +15,41 @@
 * All API methods now return false instead of null for errors and end of results for fetch methods
 
 #### New Queries:
+* ALTER SEQUENCE
 * CREATE SEQUENCE
 * DROP SEQUENCE
-* SHOW COLUMNS
+* MERGE
+* SHOW COLUMNS - From mySQL. Alias of DESCRIBE TABLE. SHOW COLUMNS allows FULL keyword to change query to "SHOW FULL COLUMNS" to get extra information.
+
+#### New SQL Functions:
+* AVG
+* ANY
+* CURRVAL
+* EVERY
+* NEXTVAL
+* SOME
 
 #### SQL Syntax and Query Changes:
+##### SELECT:
 * Added GROUP BY and HAVING support for SELECT
 * In SELECT, LEFT, RIGHT, and FULL joins support optional OUTER keyword before it.
 * Added support for LIMIT length OFFSET offset form of LIMITs
+
+##### UPDATE:
 * Added IGNORE keyword support for UPDATE queries from mySQL (which fSQL already supported for INSERTs).  If primary/unique key conflict occurs on an UPDATE, the UPDATE should fail. The IGNORE keyword will cause fSQL to ignore and not update any row that produces a unique/primary key violation.
-* Added SHOW COLUMNS from mySQL which is alias of DESCRIBE TABLE which load information about columns in a table.  SHOW COLUMNS allows FULL keyword to change query to "SHOW FULL COLUMNS" to get extra information.
+
+##### TRUNCATE:
+* Added optional [ CONTINUE | RESTART IDENTITY ] clause.
+
+##### ALTER TABLE:
+* Added SQL Standard "ALTER COLUMN" command/clause which takes the column name which can be followed by any of these:
+** SET DEFAULT
+** DROP DEFAULT
+** DROP IDENTTY
+** New identity values if the columns is an identity one. (ie. RESTART WITTH 50 CYCLE INCREMENT BY 3)
+
+##### SHOW TABLES:
 * Added FULL keyword support to SHOW TABLES.
-* Added these aggregate functions: AVG, ANY, EVERY
     
 #### Bug fixes:
 * Fixed UPDATE to actually check if the row violates a unique/primary key before updating.
@@ -37,10 +64,12 @@
 * More locations that accept backtick (`) identifiers
 * Fixed SELECT joining with an empty table
 * Fixed SELECT query not always parsing correctly
+* Fixed DROP DATABASE to actually delete the tables.
  
 #### Other:
 * Lots more error checking
 * Removed all remaining uses of ereg functions deprecated in php 5.3
+* Dropped PHP4 compatibility.  All php5+ now.
     
 ## fSQL v1.3.1
 
