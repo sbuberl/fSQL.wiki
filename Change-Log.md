@@ -43,10 +43,10 @@
 
 ##### ALTER TABLE:
 * Added SQL Standard "ALTER COLUMN" command/clause which takes the column name which can be followed by any of these:
-* * SET DEFAULT
-* * DROP DEFAULT
-* * DROP IDENTTY
-* * New identity values if the columns is an identity one. (ie. RESTART WITTH 50 CYCLE INCREMENT BY 3)
+   * SET DEFAULT
+   * DROP DEFAULT
+   * DROP IDENTTY
+   * New identity values if the columns is an identity one. (ie. RESTART WITTH 50 CYCLE INCREMENT BY 3)
 
 ##### SHOW TABLES:
 * Added FULL keyword support to SHOW TABLES.
