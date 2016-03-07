@@ -12,6 +12,7 @@
 		while(($sqrt = $fsql->fetch_single($results)) !== false) {
 			echo $sqrt."\r\n";
 		}
+*  Added fetch_all($results) method to return the SELECT query result set at once.
 * All API methods now return false instead of null for errors and end of results for fetch methods
 
 #### New Queries:
@@ -33,6 +34,9 @@
 ##### SELECT:
 * Added GROUP BY and HAVING support for SELECT
 * In SELECT, LEFT, RIGHT, and FULL joins support optional OUTER keyword before it.
+* Can now ORDER BY SELECT column numbers rather than having to use names/aliases all the time.
+* Added support for NULLS FIRST/NULLS LAST in ORDER BY.
+* Added support for SQL Standard FETCH FIRST ROWS and the optional OFFSET before it.  FETCH FIRST and LIMIT can't be used together.
 * Added support for LIMIT length OFFSET offset form of LIMITs
 
 ##### UPDATE:
