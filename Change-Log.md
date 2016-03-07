@@ -12,8 +12,8 @@
 		while(($sqrt = $fsql->fetch_single($results)) !== false) {
 			echo $sqrt."\r\n";
 		}
-*  Added fetch_all($results) method to return the SELECT query result set at once.
-* All API methods now return false instead of null for errors and end of results for fetch methods
+*  Added fetch_all($results) method to return the entire SELECT query result set at once in an array.
+*  All API methods now return false instead of null for errors and end of results for fetch methods
 
 #### New Queries:
 * ALTER SEQUENCE
