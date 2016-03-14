@@ -2,10 +2,13 @@
 ## Changes since v1.3.1
 
 #### New Features:
-*  Sequences - From SQL standard.  Named numeric values taht you can control the start value, the min and max value, whather it can cycle etc.
+*  Schemas - Named subdrectories of databases.  Every database has a schema named 'public' which is the default schema and uses the same directory as database.  Schemas are now what hold tables and sequences, not databases.
+*  Sequences - From SQL standard.  Named numeric values that you can control the start value, the min and max value, whather it can cycle etc.
 *  Identity columns - From SQL standard.  Like sequences for table columns (or a more powerful AUTOINCREMENT).  For backwards compatbility AUTOINCREMENT columns are now all the default values.
 
 #### Public API changes:
+*  Added define_schema($db_name, $schema_name) method loads the schema named $schema_name in the databased named $db_name.
+*  Added select_schema($db_name, schema_name) method which registers the schema named $schema_name in the databased named $db_name to be the default schema for queries.
 *  Added fetch_single($results, $column = 0) method which takes in SELECT query results and returns a single column value from each row in the results.  The $column parameter is optional; if none is given it return first column of each row. If the $column parameter is a number, it is index of the column to return each time.  If it's a string, its the column name/alias of the desired row to return.
 		
 		$results = $fsql->query("SELECT sqrt(colA) FROM mytable");
@@ -19,6 +22,7 @@
 * ALTER SEQUENCE
 * CREATE SEQUENCE
 * DROP SEQUENCE
+* DROP SCHEMA
 * MERGE
 * SHOW COLUMNS - From mySQL. Alias of DESCRIBE TABLE. SHOW COLUMNS allows FULL keyword to change query to "SHOW FULL COLUMNS" to get extra information.
 
@@ -45,6 +49,9 @@
 ##### TRUNCATE:
 * Added optional [ CONTINUE | RESTART IDENTITY ] clause.
 
+##### CREATE TABLE:
+* CREATE TABLE ... LIKE tableName now supports INCLUDING/EXCLUDING IDENTITY and DEFAULTS
+
 ##### ALTER TABLE:
 * Added SQL Standard "ALTER COLUMN" command/clause which takes the column name which can be followed by any of these:
    * SET DEFAULT
@@ -63,12 +70,13 @@
 * Fixed DESCRIBE/SHOW COLUMNS to specify the typename in the results
 * Fixed bug with joins not loading second table into results.
 * Fixed ON clause for JOINs to parse and load correctly
-*  Fixed SQL function CURDATE and CURTIME to run
+* Fixed SQL function CURDATE and CURTIME to run
 * Fixed SQL functions MONTH and WEEK to be registered with the environment
 * More locations that accept backtick (`) identifiers
 * Fixed SELECT joining with an empty table
 * Fixed SELECT query not always parsing correctly
 * Fixed DROP DATABASE to actually delete the tables.
+* Fixed SQL function CONCAT to work properly.
  
 #### Other:
 * Lots more error checking
