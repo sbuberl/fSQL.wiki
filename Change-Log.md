@@ -7,7 +7,6 @@
 *  Identity columns - From SQL standard.  Like sequences for table columns (or a more powerful AUTOINCREMENT).  For backwards compatbility AUTOINCREMENT columns are now all the default values.
 
 #### Public API changes:
-*  Added define_schema($db_name, $schema_name) method loads the schema named $schema_name in the databased named $db_name.
 *  Added select_schema($db_name, schema_name) method which registers the schema named $schema_name in the databased named $db_name to be the default schema for queries.
 *  Added fetch_single($results, $column = 0) method which takes in SELECT query results and returns a single column value from each row in the results.  The $column parameter is optional; if none is given it return first column of each row. If the $column parameter is a number, it is index of the column to return each time.  If it's a string, its the column name/alias of the desired row to return.
 		
@@ -21,6 +20,7 @@
 #### New Queries:
 * ALTER SEQUENCE
 * CREATE SEQUENCE
+* CREATE SCHEMA
 * DROP SEQUENCE
 * DROP SCHEMA
 * MERGE
@@ -29,6 +29,8 @@
 #### New SQL Functions:
 * AVG
 * ANY
+* CURRENT_CATALOG
+* CURRENT_SCHEMA
 * CURRVAL
 * EVERY
 * NEXTVAL
