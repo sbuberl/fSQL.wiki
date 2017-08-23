@@ -45,6 +45,10 @@
 * Added support for SQL Standard FETCH FIRST ROWS and the optional OFFSET before it.  FETCH FIRST and LIMIT can't be used together.
 * Added support for LIMIT length OFFSET offset form of LIMITs
 
+##### INSERT:
+* Added multi VALUE support to support inserting multiple rows in one query.
+* Added "DEFAULT VALUES" clause to populate the row with its defaults.
+
 ##### UPDATE:
 * Added IGNORE keyword support for UPDATE queries from mySQL (which fSQL already supported for INSERTs).  If primary/unique key conflict occurs on an UPDATE, the UPDATE should fail. The IGNORE keyword will cause fSQL to ignore and not update any row that produces a unique/primary key violation.
 
@@ -79,6 +83,7 @@
 * Fixed SELECT query not always parsing correctly
 * Fixed DROP DATABASE to actually delete the tables.
 * Fixed SQL function CONCAT to work properly.
+* Fixed INSERT not always padding missing data items with NULL.
  
 #### Other:
 * Lots more error checking
