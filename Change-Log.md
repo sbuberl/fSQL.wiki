@@ -4,7 +4,7 @@
 #### New Features:
 *  Schemas - Named subdrectories of databases.  Every database has a schema named 'public' which is the default schema and uses the same directory as database.  Schemas are now what hold tables and sequences, not databases.
 *  Sequences - From SQL standard.  Named numeric values that you can control the start value, the min and max value, whather it can cycle etc.
-*  Identity columns - From SQL standard.  Like sequences for table columns (or a more powerful AUTOINCREMENT).  For backwards compatbility AUTOINCREMENT columns are now all the default values.
+*  Identity columns - From SQL standard.  Like sequences for table columns (or a more powerful AUTOINCREMENT).  For backwards compatibility AUTOINCREMENT columns are now internally identities using same behavior it had before.
 
 #### Public API changes:
 *  Added select_schema($db_name, schema_name) method which registers the schema named $schema_name in the databased named $db_name to be the default schema for queries.
