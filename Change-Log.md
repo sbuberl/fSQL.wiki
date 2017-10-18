@@ -84,6 +84,7 @@
 * Fixed DROP DATABASE to actually delete the tables.
 * Fixed SQL function CONCAT to work properly.
 * Fixed INSERT not always padding missing data items with NULL.
+* Fixed SET clauses not properly parsing if in = inside a string value.
  
 #### Other:
 * Lots more error checking
