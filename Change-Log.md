@@ -5,6 +5,7 @@
 *  Schemas - Named subdrectories of databases.  Every database has a schema named 'public' which is the default schema and uses the same directory as database.  Schemas are now what hold tables and sequences, not databases.
 *  Sequences - From SQL standard.  Named numeric values that you can control the start value, the min and max value, whather it can cycle etc.
 *  Identity columns - From SQL standard.  Like sequences for table columns (or a more powerful AUTOINCREMENT).  For backwards compatibility AUTOINCREMENT columns are now internally identities using same behavior it had before.
+*  Keys - Store primary key lookup table in memory.
 
 #### Public API changes:
 *  Added select_schema($db_name, schema_name) method which registers the schema named $schema_name in the databased named $db_name to be the default schema for queries.
@@ -85,6 +86,7 @@
 * Fixed SQL function CONCAT to work properly.
 * Fixed INSERT not always padding missing data items with NULL.
 * Fixed SET clauses not properly parsing if in = inside a string value.
+* Fixed INSERT and UPDATE primary key duplicate values checking.
  
 #### Other:
 * Lots more error checking
