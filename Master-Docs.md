@@ -1,1 +1,0 @@
-[CREATE TABLE](https://github.com/sbuberl/fSQL/wiki/CREATE-TABLE)
