@@ -1,8 +1,8 @@
 ### [Home](https://github.com/sbuberl/fSQL/wiki)
 
-***
+### [v1.3.x Tutorial](https://github.com/sbuberl/fSQL/wiki/v1.3.x-Tutorial)
 
-### [The Basics](https://github.com/red/red/wiki/The-Basics)
+### [Master Tutorial](https://github.com/sbuberl/fSQL/wiki/Master-Tutorial)
 
 ### [Discussion and Help](https://github.com/red/red/wiki/Discussion-and-Help)
 
