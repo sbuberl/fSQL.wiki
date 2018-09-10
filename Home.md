@@ -1,4 +1,4 @@
-Welcome to the fSQL wiki!  Here you'll find documentation about the fSQL.
+Welcome to the fSQL wiki!  Here you'll find documentation about fSQL.
 
 If you're running fSQL v1.3 (or older), please check out the [fSQL v1.3 Tutorial](https://github.com/sbuberl/fSQL/wiki/v1.3.x-Tutorial)
 
