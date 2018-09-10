@@ -4,4 +4,8 @@
 
 ### [Master Tutorial](https://github.com/sbuberl/fSQL/wiki/Master-Tutorial)
 
+### [Queries](https://github.com/sbuberl/fSQL/wiki/Queries)
+
 ### [Change Log](https://github.com/sbuberl/fSQL/wiki/Change-Log)
+
+https://github.com/sbuberl/fSQL/wiki/Queries
