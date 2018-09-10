@@ -7,5 +7,3 @@
 ### [Queries](https://github.com/sbuberl/fSQL/wiki/Queries)
 
 ### [Change Log](https://github.com/sbuberl/fSQL/wiki/Change-Log)
-
-https://github.com/sbuberl/fSQL/wiki/Queries
