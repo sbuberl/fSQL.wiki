@@ -1,7 +1,7 @@
 <p>Insert one or more rows into a table<p>
 
 ```SQL
-[INSERT [IGNORE]|REPLACE] INTO tableName
+INSERT [IGNORE] INTO tableName
   [ ( columnName[ ,... ] ) ]
      [ DEFAULT VALUES
       | VALUES ( columnValue [ ,... ] )[ ,... ]
