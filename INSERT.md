@@ -46,7 +46,7 @@ INSERT INTO students (id, firstName, lastName, zip, gpa, uniform) VALUES (AUTO, 
 If the master branch, the phrase DEFAULT VALUES can be used to use the default values for all of the columns.
 ```SQL
 INSERT INTO students (id, firstName, lastName, zip, gpa, uniform) DEFAULT VALUES
-```
+``
 
 In the master branch, multiple VALUES clauses can be used to insert multiple rows into the value.
 ```SQL
@@ -59,4 +59,14 @@ INSERT INTO students SET id=1, firstName='John', lastName='Smith', gpa=3.6
 INSERT also supports the INSERT...SELECT syntax
 ```SQL
 INSERT INTO students2 SELECT * FROM students
+```
+
+If a primary key violation occurs during an INSERT, an error is returned.
+```SQL
+INSERT INTO students VALUES (1, 'John', 'Smith', 90210, 3.6, 'XL')
+INSERT INTO students VALUES (1, 'Jane', 'Doe', 12345, 4.0, 'S')
+```
+Since the id column is the primary key, after the first INSERT passes, the next one will fail because duplicate values for the primary key. To make this error ignored, use the IGNORE keyword
+```SQL
+INSERT IGNORE INTO students VALUES (1, 'Jane', 'Doe', 12345, 4.0, 'S')
 ```
