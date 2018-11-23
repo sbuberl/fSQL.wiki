@@ -11,7 +11,7 @@
 * DROP SCHEMA
 * DROP SEQUENCE
 * DROP TABLE
-* INSERT
+* [INSERT](https://github.com/sbuberl/fSQL/wiki/INSERT)
 * LOCK
 * MERGE
 * RENAME
