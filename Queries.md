@@ -15,6 +15,7 @@
 * LOCK
 * MERGE
 * RENAME
+* [REPLACE](https://github.com/sbuberl/fSQL/wiki/REPLACE)
 * ROLLBACK
 * START
 * SELECT
