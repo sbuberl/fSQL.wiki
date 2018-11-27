@@ -4,8 +4,8 @@ addressed in another tutorial.
 
 ## I. The Basics
 
-Every script that wishes to load fSQL needs to only include one file, the fSQL.php
-located in the distribution.  If fSQL.php is in the same directory as the script using it,
+Every script that wishes to load fSQL needs to only include one file, the Environment.php
+located in the distribution.  If Environment.php is in the same directory as the script using it,
 this is all you need:
 
 ```php
@@ -14,15 +14,15 @@ require_once("Environment.php");
 
 Once the file is included, there is only one class you need for all of your SQL needs:
 Environment.  This contains information on the different databases in the program
-and their location on the file system.  fSQLEnvironment is a simple API that is very similar to the PHP mysql
-API in almost every way.  For example, fSQLEnvironment's fetch_assoc() is modeled directly
+and their location on the file system.  Environment is a simple API that is very similar to the PHP mysql
+API in almost every way.  For example, Environment's fetch_assoc() is modeled directly
 after mysql_fetch_assoc() so if you're having trouble understanding fSQL's documentation,
 the PHP mysql API could also help you understand what each function does.
 
-To create a new fSQLEnvironment class, it has a simple constructor with no parameters:
+To create a new Environment class, it has a simple constructor with no parameters:
 
 ```php
-$fsql = new fSQLEnvironment();
+$fsql = new Environment();
 ```
 
 ## II. Defining Databases
