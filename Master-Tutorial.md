@@ -1,4 +1,4 @@
-This tutorial is designed to give a brief overview of the PHP fSQL API since version 1.2.
+This tutorial is designed to give a brief overview of the PHP fSQL API in the master branch.
 The syntax and function of the SQL queries understood by fSQL will be
 addressed in another tutorial.
 
