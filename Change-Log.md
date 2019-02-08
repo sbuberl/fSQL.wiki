@@ -60,6 +60,8 @@
 * CREATE TABLE ... LIKE tableName now supports INCLUDING/EXCLUDING IDENTITY and DEFAULTS
 
 ##### ALTER TABLE:
+* Added ADD COLUMN
+* Added DROP COLUMN
 * Added SQL Standard "ALTER COLUMN" command/clause which takes the column name which can be followed by any of these:
    * SET DEFAULT
    * DROP DEFAULT
