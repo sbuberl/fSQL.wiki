@@ -68,6 +68,7 @@
    * DROP DEFAULT
    * DROP IDENTTY
    * New identity values if the columns is an identity one. (ie. RESTART WITTH 50 CYCLE INCREMENT BY 3)
+ * Now supports running multiple actions in one query.
 
 ##### SHOW TABLES:
 * Added FULL keyword support to SHOW TABLES.
