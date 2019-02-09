@@ -63,6 +63,7 @@
 * Added ADD COLUMN
 * Added DROP COLUMN
 * Added SQL Standard "ALTER COLUMN" command/clause which takes the column name which can be followed by any of these:
+   * SET DATA TYPE
    * SET DEFAULT
    * DROP DEFAULT
    * DROP IDENTTY
