@@ -8,6 +8,7 @@
 *  Keys - Store primary key lookup table in memory.
 
 #### Public API changes:
+*  Dropped all PHP 4 support.
 *  All classes moved into a FSQL namespace.
 *  All classes dropped their "fSQL" prefix in their names.
 *  Added select_schema($db_name, schema_name) method which registers the schema named $schema_name in the databased named $db_name to be the default schema for queries.
